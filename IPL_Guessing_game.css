@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+main{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+#info{
+    height: 200px;
+    width: 350px;
+    background-color: red;
+    font-size: 27px;
+    border-radius: 10px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+button{
+    padding: 15px 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color:cadetblue;
+}
+button:active{
+    scale: 0.87;
+}
